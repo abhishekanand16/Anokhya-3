@@ -75,7 +75,7 @@ player is ignored, and a half-filled fifth player is rejected. Re-run the file a
   fixed visual identity, so a theme toggle would fight the brand rather than serve it).
 - Content (event rules, dates, prize pool) is transcribed from the official sponsorship deck and the
   "Final" poster. One assumption worth double-checking against the organizing team:
-  - **Date**: Saturday, 4 December 2026 (confirmed by the organizers) — set in `src/data/site.ts`.
+  - **Date**: Friday, 4 December 2026 (confirmed by the organizers) — set in `src/data/site.ts`.
   - **Schedule times**: the deck has no per-event timings, so `src/data/schedule.ts` has a placeholder
     run-of-day, clearly labeled "Tentative" on the page. Edit that file once real timings exist.
 - No personal contact details (student coordinator names/phone numbers from the sponsorship deck) are
