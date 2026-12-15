@@ -40,9 +40,9 @@ export function WrapBurst() {
           {
             autoAlpha: 1,
             scaleY: 1,
-            x: (index) => bits[index].x,
-            y: (index) => bits[index].y,
-            rotation: (index) => bits[index].rot,
+            x: (index) => bits[index]?.x ?? 0,
+            y: (index) => bits[index]?.y ?? 0,
+            rotation: (index) => bits[index]?.rot ?? 0,
             duration: 0.62,
             ease: "power3.out",
             stagger: { amount: 0.1, from: "center" },
