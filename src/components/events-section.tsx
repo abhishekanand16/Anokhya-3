@@ -7,10 +7,10 @@ export function EventsSection() {
       <div data-enter="reveal" className="mb-10 max-w-xl">
         <p className="eyebrow mb-3">Events</p>
         <h2 className="text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
-          Pick an event, lock your spot
+          The four events
         </h2>
         <p className="mt-3 text-[var(--color-muted-foreground)]">
-          Each event has its own format and team size. Tap one to see full rules and register.
+          Each one has wrapped. Open a card for the format, the rules, and your certificate.
         </p>
       </div>
 

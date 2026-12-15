@@ -8,9 +8,10 @@ import { site } from "@/data/site";
 import { cn } from "@/lib/utils";
 
 const navLinks = [
+  { href: "/#wrapped", label: "Recap" },
   { href: "/#events", label: "Events" },
   { href: "/#schedule", label: "Schedule" },
-  { href: "/#organizers", label: "Organizers" },
+  { href: "/#team", label: "Team" },
   { href: "/#contact", label: "Contact" },
 ];
 
@@ -38,9 +39,10 @@ export function SiteHeader() {
         </nav>
 
         <div className="hidden md:block">
-          <Link href="/#events" className="btn-primary">
-            Register
-          </Link>
+          <a href={site.certificatesUrl} target="_blank" rel="noreferrer" className="btn-primary">
+            Certificates
+            <span className="sr-only"> (opens in a new tab)</span>
+          </a>
         </div>
 
         <button
@@ -73,9 +75,16 @@ export function SiteHeader() {
                 {link.label}
               </Link>
             ))}
-            <Link href="/#events" onClick={() => setOpen(false)} className="btn-primary mt-2 w-full">
-              Register
-            </Link>
+            <a
+              href={site.certificatesUrl}
+              target="_blank"
+              rel="noreferrer"
+              onClick={() => setOpen(false)}
+              className="btn-primary mt-2 w-full"
+            >
+              Certificates
+              <span className="sr-only"> (opens in a new tab)</span>
+            </a>
           </nav>
         </div>
       </div>

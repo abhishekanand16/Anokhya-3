@@ -1,6 +1,7 @@
 import Link from "next/link";
-import { CalendarDays, MapPin, Trophy } from "lucide-react";
+import { CalendarDays, Download, MapPin, Trophy } from "lucide-react";
 import { Mark } from "@/components/mark";
+import { WrapBurst } from "@/components/wrap-burst";
 import { site } from "@/data/site";
 
 export function Hero() {
@@ -12,7 +13,7 @@ export function Hero() {
         </div>
 
         <p data-enter="copy" className="eyebrow mb-4">
-          Dept. of AI &amp; ML · DSCE
+          Event complete
         </p>
 
         <h1
@@ -22,8 +23,13 @@ export function Hero() {
           {site.name}
         </h1>
 
+        <p data-enter="copy" className="relative mt-5 text-2xl font-semibold tracking-tight sm:text-3xl">
+          That&apos;s a wrap
+          <WrapBurst />
+        </p>
+
         <p data-enter="copy" className="mt-5 max-w-xl text-lg text-[var(--color-muted-foreground)] sm:text-xl">
-          {site.tagline}
+          Where tech met the unforeseen.
         </p>
 
         <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
@@ -41,20 +47,24 @@ export function Hero() {
           </span>
         </div>
 
-        <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
-          <Link
-            href="/#events"
+        <div id="certificates" className="mt-10 flex flex-wrap items-center justify-center gap-4">
+          <a
+            href={site.certificatesUrl}
+            target="_blank"
+            rel="noreferrer"
             data-enter="cta"
             className="btn bg-[var(--color-electric)] px-8 text-[var(--color-electric-ink)] shadow-[0_8px_24px_-8px_rgba(2,151,222,0.65)] hover:bg-[var(--color-electric-hover)] hover:shadow-[0_8px_28px_-6px_rgba(58,180,234,0.55)] focus-visible:outline-[var(--color-electric)] active:scale-[0.97]"
           >
-            Explore events
-          </Link>
+            <Download size={16} aria-hidden />
+            Download certificate
+            <span className="sr-only"> (opens in a new tab)</span>
+          </a>
           <Link
-            href="/#schedule"
+            href="/#wrapped"
             data-enter="cta"
             className="btn border border-[var(--color-electric)]/50 bg-[var(--color-electric)]/10 px-8 text-[var(--color-electric)] hover:bg-[var(--color-electric)]/18 focus-visible:outline-[var(--color-electric)] active:scale-[0.97]"
           >
-            View schedule
+            See the recap
           </Link>
         </div>
       </div>

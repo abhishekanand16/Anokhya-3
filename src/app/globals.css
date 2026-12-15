@@ -202,6 +202,24 @@
   transition: opacity 0.35s ease;
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  [data-complete="tick"] {
+    opacity: 0;
+  }
+
+  [data-complete="stroke"] {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-complete="body"] {
+    filter: grayscale(1) brightness(0.85);
+    opacity: 0.78;
+  }
+}
+
 .event-card:hover {
   transform: translateY(-3px);
   border-color: color-mix(in srgb, var(--accent) 38%, transparent);

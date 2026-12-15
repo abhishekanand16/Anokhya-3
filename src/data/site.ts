@@ -6,7 +6,11 @@ export const site = {
   name: "Anokhya 3.0",
   tagline: "Where tech meets the unforeseen",
   shortDescription:
-    "A technical fest by the Department of Artificial Intelligence & Machine Learning at Dayananda Sagar College of Engineering, featuring 6 events open to individual and group participation.",
+    "Anokhya 3.0 has wrapped. The AIML tech fest at Dayananda Sagar College of Engineering ran four events on campus. Participants can download their certificates.",
+  /** Flip back to true only if registration should open again. */
+  registrationOpen: false,
+  certificatesUrl:
+    "https://drive.google.com/drive/folders/1ZuUfxJCohphEy-eRhXR7TnrE-a_Ov9BS?usp=sharing",
   date: {
     display: "Saturday, 4 December 2026",
     iso: "2026-12-04",
