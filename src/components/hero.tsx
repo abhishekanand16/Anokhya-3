@@ -60,7 +60,7 @@ export function Hero() {
             <span className="sr-only"> (opens in a new tab)</span>
           </a>
           <Link
-            href="/#recap"
+            href="/#wrapped"
             data-enter="cta"
             className="btn border border-[var(--color-electric)]/50 bg-[var(--color-electric)]/10 px-8 text-[var(--color-electric)] hover:bg-[var(--color-electric)]/18 focus-visible:outline-[var(--color-electric)] active:scale-[0.97]"
           >

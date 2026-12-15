@@ -139,17 +139,6 @@
   html.motion-ready [data-enter="cta"] {
     opacity: 0;
   }
-
-  html.motion-ready [data-recap="clip"] {
-    opacity: 0;
-    visibility: hidden;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  [data-stills-pin] {
-    overflow-x: auto;
-  }
 }
 
 @layer utilities {
