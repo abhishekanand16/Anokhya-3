@@ -1,6 +1,7 @@
 "use server";
 
 import { getEventBySlug } from "@/data/events";
+import { site } from "@/data/site";
 import { getEventTerms } from "@/data/terms";
 import { termsAccepted } from "@/lib/terms-gate";
 import { buildRegistrationSchema, type Participant } from "@/lib/validation";
@@ -32,6 +33,13 @@ export async function registerForEvent(
   _prevState: RegisterActionState,
   formData: FormData,
 ): Promise<RegisterActionState> {
+  if (!site.registrationOpen) {
+    return {
+      status: "error",
+      message: "Anokhya 3.0 has wrapped. Registrations are closed.",
+    };
+  }
+
   const slug = String(formData.get("eventSlug") ?? "");
   const event = getEventBySlug(slug);
 

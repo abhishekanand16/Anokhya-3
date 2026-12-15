@@ -2,6 +2,7 @@
 
 Event website for **Anokhya 3.0** — *"Where tech meets the unforeseen"*, the tech fest run by the
 Department of Artificial Intelligence & Machine Learning, Dayananda Sagar College of Engineering.
+The public site is the wrap-up: the fest is complete, registration is closed, and certificates link from the homepage.
 
 ## Run it
 
@@ -83,7 +84,8 @@ player is ignored, and a half-filled fifth player is rejected. Re-run the file a
 
 ### Editing content
 
-- `src/data/site.ts` — dates, venue, prize pool, socials.
+- `src/data/site.ts` — dates, venue, prize pool, socials, `registrationOpen`, and the certificate folder link.
+- `src/data/wrap.ts` — recap stats. Organizer posters live in `public/wrap/`.
 - `src/data/events.ts` — the 6 events, rules, team sizes. `slug` doubles as the Supabase `event_slug`
   value, so changing a slug after registrations start means old rows won't match the new one.
 - `src/data/schedule.ts` — the day-of timeline shown on the homepage.

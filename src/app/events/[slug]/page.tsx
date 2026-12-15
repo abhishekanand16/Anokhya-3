@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, Camera, Trophy, Users } from "lucide-react";
 import { events, formatTeamSizeLabel, getEventBySlug } from "@/data/events";
+import { site } from "@/data/site";
 import { eventIcons } from "@/lib/event-visuals";
 import { RegisterGate } from "@/components/register-gate";
 import { SlotsBadge } from "@/components/slots-badge";
@@ -80,7 +81,11 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
               Prize pool {event.prizePool}
             </span>
             {event.capacityNote && <span className="reg-chip reg-chip-muted">{event.capacityNote}</span>}
-            <SlotsBadge slug={event.slug} variant="chip" />
+            {site.registrationOpen ? (
+              <SlotsBadge slug={event.slug} variant="chip" />
+            ) : (
+              <span className="reg-chip">Complete</span>
+            )}
           </div>
 
           <div className="mt-8 space-y-3">

@@ -35,17 +35,13 @@ export function ScheduleSection() {
           <p className="eyebrow mb-3">Schedule</p>
 
           <h2 className="text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
-            Day-of timeline
+            Run of show
           </h2>
 
           <p className="mt-3 text-[var(--color-muted-foreground)]">
             {site.date.display} · {site.venue.name}
           </p>
         </div>
-
-        <span className="chip">
-          Tentative — final timings announced closer to the event
-        </span>
       </div>
 
       <div

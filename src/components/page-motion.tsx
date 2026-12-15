@@ -33,7 +33,12 @@ export function PageMotion({ children }: { children: ReactNode }) {
           motion: "(prefers-reduced-motion: no-preference)",
         },
         (context) => {
-          if (context.conditions?.reduceMotion) return;
+          if (context.conditions?.reduceMotion) {
+            gsap.set("[data-complete='tick']", { autoAlpha: 1, scale: 1 });
+            gsap.set("[data-complete='stroke']", { strokeDasharray: 1, strokeDashoffset: 0 });
+            gsap.set("[data-complete='body']", { filter: "grayscale(1) brightness(0.85)", opacity: 0.78 });
+            return;
+          }
 
           const mark = gsap.utils.toArray<HTMLElement>("[data-enter='mark']");
           if (mark.length) {
@@ -84,6 +89,47 @@ export function PageMotion({ children }: { children: ReactNode }) {
           const revealPassed = () => {
             show(reveals.filter((el) => el.getBoundingClientRect().top < window.innerHeight));
           };
+
+          const completed = gsap.utils.toArray<HTMLElement>("[data-complete='card']");
+          if (completed.length) {
+            completed.forEach((card) => {
+              const stroke = card.querySelector("[data-complete='stroke']");
+              if (stroke) gsap.set(stroke, { strokeDasharray: 1, strokeDashoffset: 1 });
+            });
+
+            const checks = gsap.timeline({
+              scrollTrigger: {
+                trigger: "#events .grid",
+                start: "top 78%",
+                once: true,
+              },
+            });
+
+            completed.forEach((card, index) => {
+              const tick = card.querySelector("[data-complete='tick']");
+              const stroke = card.querySelector("[data-complete='stroke']");
+              const body = card.querySelector("[data-complete='body']");
+              const at = index * 0.22;
+              if (tick) {
+                checks.fromTo(
+                  tick,
+                  { autoAlpha: 0, scale: 0.55 },
+                  { autoAlpha: 1, scale: 1, duration: 0.38, ease: "back.out(2.2)" },
+                  at,
+                );
+              }
+              if (stroke) {
+                checks.to(stroke, { strokeDashoffset: 0, duration: 0.32, ease: "power2.out" }, at + 0.08);
+              }
+              if (body) {
+                checks.to(
+                  body,
+                  { filter: "grayscale(1) brightness(0.85)", opacity: 0.78, duration: 0.42, ease: "power2.out" },
+                  at + 0.12,
+                );
+              }
+            });
+          }
 
           if (reveals.length) {
             gsap.set(reveals, { autoAlpha: 0, y: 28 });
