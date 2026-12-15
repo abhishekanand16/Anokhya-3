@@ -13,7 +13,7 @@ export function AboutSection() {
 
         <p className="text-balance text-lg leading-relaxed text-[var(--color-muted-foreground)] sm:col-span-2">
           {site.name} was the tech fest of the {site.organizer.department} at {site.organizer.college}.
-          Four events, one Saturday, and teams that stayed with it to the end. The day is done, and the
+          Four events, one Friday, and teams that stayed with it to the end. The day is done, and the
           certificates are out.
         </p>
       </div>

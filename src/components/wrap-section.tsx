@@ -15,7 +15,7 @@ export function WrapSection() {
           The fest, in one sitting
         </h2>
         <p className="mt-3 text-[var(--color-muted-foreground)]">
-          Four events. One Saturday. Here is the recap.
+          Four events. One Friday. Here is the recap.
         </p>
       </div>
 

@@ -16,6 +16,6 @@ export const wrapStats = [
   {
     kicker: "The day",
     value: "4 Dec",
-    detail: "One Saturday at DSCE, Kumaraswamy Layout.",
+    detail: "One Friday at DSCE, Kumaraswamy Layout.",
   },
 ] as const;

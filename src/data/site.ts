@@ -12,7 +12,7 @@ export const site = {
   certificatesUrl:
     "https://drive.google.com/drive/folders/1ZuUfxJCohphEy-eRhXR7TnrE-a_Ov9BS?usp=sharing",
   date: {
-    display: "Saturday, 4 December 2026",
+    display: "Friday, 4 December 2026",
     iso: "2026-12-04",
   },
   venue: {
