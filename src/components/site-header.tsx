@@ -8,7 +8,7 @@ import { site } from "@/data/site";
 import { cn } from "@/lib/utils";
 
 const navLinks = [
-  { href: "/#wrapped", label: "Recap" },
+  { href: "/#recap", label: "Recap" },
   { href: "/#events", label: "Events" },
   { href: "/#schedule", label: "Schedule" },
   { href: "/#team", label: "Team" },
